@@ -14,7 +14,8 @@ defmodule Quickbooks.MixProject do
   # Run "mix help compile.app" to learn about applications.
   def application do
     [
-      extra_applications: [:logger]
+      extra_applications: [:logger],
+      mod: {Quickbooks, []}
     ]
   end
 
@@ -22,6 +23,9 @@ defmodule Quickbooks.MixProject do
   defp deps do
     [
       {:ecto, "~> 3.10"},
+      {:ecto_sql, "~> 3.10"},
+      {:postgrex, "~> 0.17"},
+      {:jason, "~> 1.2"},
       {:tesla, "~> 1.11"}
     ]
   end

@@ -1,21 +1,49 @@
-# Quickbooks
+# QuickBooks Elixir Library
 
-**TODO: Add description**
+⚠️ **Example Repository Notice**
 
-## Installation
+This is an example repository extracted from a production application to demonstrate QuickBooks API integration patterns in Elixir. The code is close to working but **does not currently function** as a complete library.
 
-If [available in Hex](https://hex.pm/docs/publish), the package can be installed
-by adding `quickbooks` to your list of dependencies in `mix.exs`:
+## About This Repository
 
-```elixir
-def deps do
-  [
-    {:quickbooks, "~> 0.1.0"}
-  ]
-end
+This codebase demonstrates:
+- OAuth 2.0 authentication flow with QuickBooks Online API
+- Ecto-based data modeling for QuickBooks entities
+- HTTP client implementation using Tesla
+- Multi-tenant architecture supporting multiple companies
+- Data transformation between Elixir structs and QuickBooks API formats
+
+## Current Status
+
+The code has been extracted and refactored from a larger production application, but several issues remain:
+- Some module references may be incorrect or missing
+- Configuration may need adjustment for your environment
+- Database migrations have been generated but schemas may need updates
+- Test coverage is incomplete
+- Some dependencies or setup steps may be missing
+
+## Structure
+
+- **Authentication**: OAuth 2.0 flow via `AuthClient`
+- **API Client**: HTTP requests via `Client` 
+- **Data Models**: Ecto schemas for Companies, Tokens, and QuickBooks entities
+- **Utilities**: Data encoding/parsing between Elixir and QuickBooks formats
+
+## Getting Started
+
+```bash
+# Install dependencies
+mix deps.get
+
+# Create and migrate database
+mix ecto.create
+mix ecto.migrate
+
+# Run tests (may have failures)
+mix test
 ```
 
-Documentation can be generated with [ExDoc](https://github.com/elixir-lang/ex_doc)
-and published on [HexDocs](https://hexdocs.pm). Once published, the docs can
-be found at <https://hexdocs.pm/quickbooks>.
+## Contributing
+
+This is primarily an example repository. While contributions are welcome to improve the example, this is not intended as a production-ready library.
 

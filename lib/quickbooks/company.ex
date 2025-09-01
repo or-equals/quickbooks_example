@@ -5,7 +5,6 @@ defmodule Quickbooks.Company do
   alias Companies.CompanyToken
   alias Quickbooks.{Class,CustomField,Department,InvoiceItem,PaymentMethod}
 
-  @derive {Phoenix.Param, key: :company_id}
   @primary_key {:company_id, :id, autogenerate: true}
   schema "companies" do
     field :name, :string
