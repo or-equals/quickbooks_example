@@ -1,4 +1,4 @@
-# QuickBooks Elixir Library
+# QuickBooks Elixir Example Repo
 
 ⚠️ **Example Repository Notice**
 
